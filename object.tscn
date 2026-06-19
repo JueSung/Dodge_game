@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://d1vvtu55475v8"]
+
+[ext_resource type="Script" uid="uid://1pi7xai684c2" path="res://object.gd" id="1_l2ofb"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_rfk7t"]
+
+[node name="object" type="RigidBody2D" unique_id=191189]
+collision_layer = 0
+gravity_scale = 0.0
+contact_monitor = true
+max_contacts_reported = 8
+script = ExtResource("1_l2ofb")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1552468445]
+shape = SubResource("RectangleShape2D_rfk7t")
+
+[node name="TextureRect" type="ColorRect" parent="." unique_id=326182807]
+offset_right = 40.0
+offset_bottom = 40.0
+color = Color(0.09411765, 0.09411765, 0.09411765, 1)
